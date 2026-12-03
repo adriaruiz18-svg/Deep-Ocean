@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: f7ccf9c1c383a5948b0356c58e3cd98a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - fuenteTTF: {fileID: 12800000, guid: 7fa119804725cb94299495bd0eaeeab1, type: 3}
+  - fuente: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

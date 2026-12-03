@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: 1570ee37f5da7724bb2291b9deebfbdc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6270763045782011242
+    second: mini1_0
+  - first:
+      213: 5354100986351565826
+    second: mini1_1
+  - first:
+      213: 430660461595042361
+    second: mini1_2
+  - first:
+      213: 7852079239806467636
+    second: mini1_3
+  - first:
+      213: 4640242370951434831
+    second: mini1_4
+  - first:
+      213: -7757413002304327149
+    second: mini1_5
+  - first:
+      213: 4343134752782997559
+    second: mini1_6
+  - first:
+      213: -4989097612135326414
+    second: mini1_7
+  - first:
+      213: 973749031840921495
+    second: mini1_8
+  - first:
+      213: 1892805465277501996
+    second: mini1_9
+  - first:
+      213: 4834509036242920045
+    second: mini1_10
+  - first:
+      213: -4190131989181497589
+    second: mini1_11
+  - first:
+      213: -4702320353215355579
+    second: mini1_12
+  - first:
+      213: 7693283389255811797
+    second: mini1_13
+  - first:
+      213: 4193833607115779294
+    second: mini1_14
+  - first:
+      213: 8200907138014879269
+    second: mini1_15
+  - first:
+      213: 961007041662102939
+    second: mini1_16
+  - first:
+      213: -4399065984811458926
+    second: mini1_17
+  - first:
+      213: 4170458246782015584
+    second: mini1_18
+  - first:
+      213: 8377159378517845017
+    second: mini1_19
+  - first:
+      213: -9207807168072320052
+    second: mini1_20
+  - first:
+      213: -5077223688696261298
+    second: mini1_21
+  - first:
+      213: 4945222134099886356
+    second: mini1_22
+  - first:
+      213: -5367372425790678568
+    second: mini1_23
+  - first:
+      213: 5187415260088777825
+    second: mini1_24
+  - first:
+      213: -1175034994121320122
+    second: mini1_25
+  - first:
+      213: -3255767933229152003
+    second: mini1_26
+  - first:
+      213: -4206126538664455040
+    second: mini1_27
+  - first:
+      213: 4749738142048654185
+    second: mini1_28
+  - first:
+      213: 4323555837902321581
+    second: mini1_29
+  - first:
+      213: 3372845850809894644
+    second: mini1_30
+  - first:
+      213: -1764134066217310070
+    second: mini1_31
+  - first:
+      213: 3134788399934868084
+    second: mini1_32
+  - first:
+      213: 7097103176027224016
+    second: mini1_33
+  - first:
+      213: -3425295519517624478
+    second: mini1_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mini1_0
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 415
+        width: 999
+        height: 778
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6dbb7624c9360750800000000000000
+      internalID: 6270763045782011242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_1
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 1162
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20cbd07da769d4a40800000000000000
+      internalID: 5354100986351565826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_2
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 1159
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932ad2878630af500800000000000000
+      internalID: 430660461595042361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_3
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 1164
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e32ec677038fc60800000000000000
+      internalID: 7852079239806467636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_4
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 1071
+        width: 48
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42d640f9d3756040800000000000000
+      internalID: 4640242370951434831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_5
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 1117
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31277a599f1285490800000000000000
+      internalID: -7757413002304327149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_6
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 1049
+        width: 61
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738d847fb0ae54c30800000000000000
+      internalID: 4343134752782997559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_7
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 947
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d9ce6b72a23cab0800000000000000
+      internalID: -4989097612135326414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_8
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 782
+        width: 104
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7973247d593738d00800000000000000
+      internalID: 973749031840921495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_9
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 807
+        width: 32
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2298caca88944a10800000000000000
+      internalID: 1892805465277501996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_10
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 913
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62eca8aa50a71340800000000000000
+      internalID: 4834509036242920045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_11
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 919
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ff5d6f729a9d5c0800000000000000
+      internalID: -4190131989181497589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_12
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 857
+        width: 61
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545628e7d800ebeb0800000000000000
+      internalID: -4702320353215355579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_13
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 895
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d281055b7804ca60800000000000000
+      internalID: 7693283389255811797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_14
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 864
+        width: 12
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc2b3f127d733a30800000000000000
+      internalID: 4193833607115779294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_15
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 878
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e975d77997fc170800000000000000
+      internalID: 8200907138014879269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_16
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 831
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d2be010de265d00800000000000000
+      internalID: 961007041662102939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_17
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 818
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e1fc74bc063f2c0800000000000000
+      internalID: -4399065984811458926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_18
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 682
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0685a0eeda170e930800000000000000
+      internalID: 4170458246782015584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_19
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 642
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91463671216a14470800000000000000
+      internalID: 8377159378517845017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_20
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 611
+        width: 38
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbf0ca6a2c473080800000000000000
+      internalID: -9207807168072320052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_21
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 649
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e459f0694f31a89b0800000000000000
+      internalID: -5077223688696261298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_22
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 611
+        width: 41
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4114c6e7455f0a440800000000000000
+      internalID: 4945222134099886356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_23
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 636
+        width: 15
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9158f57334385b0800000000000000
+      internalID: -5367372425790678568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_24
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 634
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c3808e1b66df740800000000000000
+      internalID: 5187415260088777825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_25
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 597
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649deb006ef61bfe0800000000000000
+      internalID: -1175034994121320122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_26
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 582
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8c4c4805031d2d0800000000000000
+      internalID: -3255767933229152003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_27
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 519
+        width: 76
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084df86b236d0a5c0800000000000000
+      internalID: -4206126538664455040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_28
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 534
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9631feccca57ae140800000000000000
+      internalID: 4749738142048654185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_29
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 544
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7fbbc902b500c30800000000000000
+      internalID: 4323555837902321581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_30
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 515
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f68ca36e61cece20800000000000000
+      internalID: 3372845850809894644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_31
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 519
+        width: 54
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88a3fed9698487e0800000000000000
+      internalID: -1764134066217310070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_32
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 508
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a0220e071018b20800000000000000
+      internalID: 3134788399934868084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_33
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 468
+        width: 76
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7366d8cb9fd7260800000000000000
+      internalID: 7097103176027224016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mini1_34
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 492
+        width: 45
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2673a6c7fd7e670d0800000000000000
+      internalID: -3425295519517624478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mini1_0: 6270763045782011242
+      mini1_1: 5354100986351565826
+      mini1_10: 4834509036242920045
+      mini1_11: -4190131989181497589
+      mini1_12: -4702320353215355579
+      mini1_13: 7693283389255811797
+      mini1_14: 4193833607115779294
+      mini1_15: 8200907138014879269
+      mini1_16: 961007041662102939
+      mini1_17: -4399065984811458926
+      mini1_18: 4170458246782015584
+      mini1_19: 8377159378517845017
+      mini1_2: 430660461595042361
+      mini1_20: -9207807168072320052
+      mini1_21: -5077223688696261298
+      mini1_22: 4945222134099886356
+      mini1_23: -5367372425790678568
+      mini1_24: 5187415260088777825
+      mini1_25: -1175034994121320122
+      mini1_26: -3255767933229152003
+      mini1_27: -4206126538664455040
+      mini1_28: 4749738142048654185
+      mini1_29: 4323555837902321581
+      mini1_3: 7852079239806467636
+      mini1_30: 3372845850809894644
+      mini1_31: -1764134066217310070
+      mini1_32: 3134788399934868084
+      mini1_33: 7097103176027224016
+      mini1_34: -3425295519517624478
+      mini1_4: 4640242370951434831
+      mini1_5: -7757413002304327149
+      mini1_6: 4343134752782997559
+      mini1_7: -4989097612135326414
+      mini1_8: 973749031840921495
+      mini1_9: 1892805465277501996
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
